@@ -4,6 +4,6 @@ This spreadsheet lists every trainer encounter in vanilla Emerald up to the Elit
 
 [Emerald Trainers Per Badge](https://docs.google.com/spreadsheets/d/1xOX6v3M9tCQWRRh08zq_g1ry0_8gN9y3w9Wzmf4T0t0/edit?usp=sharing)
 
-This spreadsheet lists the vanilla Emerald NPC trainers and the default NPC palette they use. This would be helpful if you would would like some basic indication of what would happen to which trainer sprites if you would like to alter a default NPC pal, or if you'd like to make some broader color changes to a bunch of NPCs, things of that nature:
+This spreadsheet lists the vanilla Emerald NPCs, trainers, gym leaders, elite four, etc and the default NPC palette they use. This would be helpful if you would would like some basic indication of what would happen to which other sprites if you would like to alter a default NPC pal, or if you'd like to make some broader color changes to a bunch of NPCs, things of that nature:
 
 [Emerald Trainer NPC Palette Numbers](https://docs.google.com/spreadsheets/d/1ox_-JMWkhfRWaEY1U_bCoCD-M4_ks-LweqWTEp1hHoA/edit?usp=sharing)
