@@ -12,4 +12,5 @@ Emerald Facility was made with extensive help from the Pokeemerald romhacking co
 * -[Fuckin'...Albuterol](https://www.youtube.com/watch?v=z9axM3OY2T8)
 * -[ShinyDragonHunter](https://github.com/ShinyDragonHunter), for his excellent ideas, coding help, and inspiring work
 * -[Pawkkie](https://github.com/Pawkkie), for his help and extremely clutch knowledge of pokeemerald
+* -Spirits Undead for his help with the Safari Zone catch rate issue
 * -OnlyNeedJuan, Kaixer, [wiz1989](https://github.com/wiz1989), [Purrfect Doodle](https://purrfectdoodle.com), Kasen, and any and everyone else who either knowingly or unknowingly posted something that helped me or inspired me
