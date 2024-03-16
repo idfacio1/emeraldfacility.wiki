@@ -2,14 +2,14 @@ To my knowledge this is not recorded anywhere outside of RHH/Team Aquas, and I'v
 
 In battle_script_commands.c
 
-static void Cmd_handleballthrow(void)
-...
-        if (gBattleResults.catchAttempts[gLastUsedItem - FIRST_BALL] < 255)
-            gBattleResults.catchAttempts[gLastUsedItem - FIRST_BALL]++;
+`static void Cmd_handleballthrow(void)`
+`...`
+        `if (gBattleResults.catchAttempts[gLastUsedItem - FIRST_BALL] < 255)`
+            `gBattleResults.catchAttempts[gLastUsedItem - FIRST_BALL]++;`
 
--        if (odds > 254) // mon caught
-+        if (odds > 254 || gLastUsedItem == ITEM_SAFARI_BALL) // mon caught
-        {
-            BtlController_EmitBallThrowAnim(gBattlerAttacker, BUFFER_A, BALL_3_SHAKES_SUCCESS);
-            MarkBattlerForControllerExec(gBattlerAttacker);
-            TryBattleFormChange(gBattlerTarget, FORM_CHANGE_END_BATTLE);
+`-        if (odds > 254) // mon caught`
+`+        if (odds > 254 || gLastUsedItem == ITEM_SAFARI_BALL) // mon caught`
+        `{`
+            `BtlController_EmitBallThrowAnim(gBattlerAttacker, BUFFER_A, BALL_3_SHAKES_SUCCESS);`
+            `MarkBattlerForControllerExec(gBattlerAttacker);`
+            `TryBattleFormChange(gBattlerTarget, FORM_CHANGE_END_BATTLE);`
