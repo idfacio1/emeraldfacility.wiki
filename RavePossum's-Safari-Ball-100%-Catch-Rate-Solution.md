@@ -7,8 +7,8 @@ To my knowledge this is not recorded anywhere outside of RHH/Team Aquas, and I'v
             if (gBattleResults.catchAttempts[gLastUsedItem - FIRST_BALL] < 255)
                 gBattleResults.catchAttempts[gLastUsedItem - FIRST_BALL]++;
 
-    + REPLACE->   if (odds > 254) // mon caught
-    - ADD->       if (odds > 254 || gLastUsedItem == ITEM_SAFARI_BALL) // mon caught
+    ```diff + REPLACE->   if (odds > 254) // mon caught```
+    ```diff - ADD->       if (odds > 254 || gLastUsedItem == ITEM_SAFARI_BALL) // mon caught```
             {
                 BtlController_EmitBallThrowAnim(gBattlerAttacker, BUFFER_A, BALL_3_SHAKES_SUCCESS);
                 MarkBattlerForControllerExec(gBattlerAttacker);
