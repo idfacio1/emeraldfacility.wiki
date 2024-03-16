@@ -7,3 +7,9 @@ This spreadsheet lists every trainer encounter in vanilla Emerald up to the Elit
 This spreadsheet lists the vanilla Emerald NPCs, trainers, gym leaders, elite four, etc and the default NPC palette they use. This would be helpful if you would would like some basic indication of what would happen to which other sprites if you would like to alter a default NPC pal, or if you'd like to make some broader color changes to a bunch of NPCs, things of that nature:
 
 [Emerald Trainer NPC Palette Numbers](https://docs.google.com/spreadsheets/d/1ox_-JMWkhfRWaEY1U_bCoCD-M4_ks-LweqWTEp1hHoA/edit?usp=sharing)
+
+I also needed to create some new evolution stones and palettes (each based off the key stone icon):
+[Emerald Facility Evo Stones](https://drive.google.com/file/d/1ArA9IzUbZkKeTvQSbhpU-yXEEX70w4ha/view?usp=drive_link)
+
+And I needed to modify some NPC sprites, pals, and front battlers, as well as changed the badges. I generated pal files for every changed front battle sprite, but I don't think they're strictly necessary:
+[Emerald Facility Robot Sprites](https://drive.google.com/file/d/1Aednor1GPGBbPBFwXy1uYtGVIGqLc6i_/view?usp=drive_link)
