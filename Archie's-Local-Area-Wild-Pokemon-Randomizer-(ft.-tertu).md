@@ -12,7 +12,7 @@ In wild_encounter.c:
 
 }
 
-<span style="color: green"> + static const u16 gRandomMonListArray[] =
+<font color="green"> + static const u16 gRandomMonListArray[] =
 {
 SPECIES_BULBASAUR,
 SPECIES_IVYSAUR,
@@ -20,8 +20,8 @@ SPECIES_VENUSAUR,
 SPECIES_CHARMANDER,
 [...]
 SPECIES_PECHARUNT,
-}; </span>
-
+}; 
+</font>
 static void CreateWildMon(u16 species, u8 level)
 {
     bool32 checkCuteCharm;
