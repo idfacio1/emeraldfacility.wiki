@@ -40,3 +40,5 @@ static void CreateWildMon(u16 species, u8 level)
 ```
 
 Add the wild Pokemon you'd like to randomly appear in the first added green section. I am not aware of a max for this array. Note that the number of Pokemon in this array must match and be entered in the `[Random() % ###];` at the end of the function. 
+
+In the second set of added lines, make sure that you have the correct map info after each of the `MAP_GROUP` and `MAP_NUM` lines respectively. 
