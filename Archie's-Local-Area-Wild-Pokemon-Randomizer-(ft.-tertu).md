@@ -20,7 +20,7 @@ SPECIES_VENUSAUR,
 SPECIES_CHARMANDER,
 [...]
 SPECIES_PECHARUNT,
-}; <\span>
+}; </span>
 
 static void CreateWildMon(u16 species, u8 level)
 {
