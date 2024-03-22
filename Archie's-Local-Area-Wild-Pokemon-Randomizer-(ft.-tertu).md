@@ -6,7 +6,8 @@ If you use this code, please credit Archie and tertu, as this code is fully the 
 
 In wild_encounter.c:
 
-`    // random nature
+```
+    // random nature
     return Random() % NUM_NATURES;
 
 }
@@ -68,4 +69,6 @@ static void CreateWildMon(u16 species, u8 level)
 #define TRY_GET_ABILITY_INFLUENCED_WILD_MON_INDEX(wildPokemon, type, ability, ptr, count) TryGetAbilityInfluencedWildMonIndex(wildPokemon, type, ability, ptr, count)
 #else
 #define TRY_GET_ABILITY_INFLUENCED_WILD_MON_INDEX(wildPokemon, type, ability, ptr, count) TryGetAbilityInfluencedWildMonIndex(wildPokemon, type, ability, ptr)
-#endif`
+#endif
+
+```
