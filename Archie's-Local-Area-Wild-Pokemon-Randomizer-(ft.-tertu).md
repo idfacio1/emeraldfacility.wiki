@@ -12,7 +12,7 @@ In wild_encounter.c:
 
 }
 
-static const u16 gRandomMonListArray[] =
+<span style="color: green"> + static const u16 gRandomMonListArray[] =
 {
 SPECIES_BULBASAUR,
 SPECIES_IVYSAUR,
@@ -20,7 +20,7 @@ SPECIES_VENUSAUR,
 SPECIES_CHARMANDER,
 [...]
 SPECIES_PECHARUNT,
-};
+}; <\span>
 
 static void CreateWildMon(u16 species, u8 level)
 {
