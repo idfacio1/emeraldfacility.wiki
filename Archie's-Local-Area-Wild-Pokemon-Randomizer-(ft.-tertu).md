@@ -38,3 +38,5 @@ static void CreateWildMon(u16 species, u8 level)
     switch (gSpeciesInfo[species].genderRatio)
 
 ```
+
+Add the wild Pokemon you'd like to randomly appear in the first added green section. I am not aware of a max for this array. Note that the number of Pokemon in this array must match and be entered in the `[Random() % ###];` at the end of the function. 
