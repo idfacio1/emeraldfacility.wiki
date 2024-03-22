@@ -12,7 +12,7 @@ In wild_encounter.c:
 
 }
 
-<font color="green"> + static const u16 gRandomMonListArray[] =
+ static const u16 gRandomMonListArray[] =
 {
 SPECIES_BULBASAUR,
 SPECIES_IVYSAUR,
@@ -21,7 +21,7 @@ SPECIES_CHARMANDER,
 [...]
 SPECIES_PECHARUNT,
 }; 
-</font>
+
 static void CreateWildMon(u16 species, u8 level)
 {
     bool32 checkCuteCharm;
@@ -71,4 +71,12 @@ static void CreateWildMon(u16 species, u8 level)
 #define TRY_GET_ABILITY_INFLUENCED_WILD_MON_INDEX(wildPokemon, type, ability, ptr, count) TryGetAbilityInfluencedWildMonIndex(wildPokemon, type, ability, ptr)
 #endif
 
+```
+
+```diff
+- text in red
++ text in green
+! text in orange
+# text in gray
+@@ text in purple (and bold)@@
 ```
