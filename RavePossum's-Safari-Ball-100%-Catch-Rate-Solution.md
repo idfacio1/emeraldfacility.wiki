@@ -1,4 +1,4 @@
-To my knowledge this is not recorded anywhere outside of RHH/Team Aquas, and I've recorded it here for posterity. Below is RavePossum's solution for making Safari Balls have a 100% catch rate, as implemented in Emerald Facility:
+To my knowledge this is not recorded anywhere outside of RHH/Team Aquas, and I've recorded it here for posterity. Below is RavePossum's solution for making Safari Balls have a 100% catch rate, as implemented in Emerald Facility. If for some reason you use this code, credit RavePossum:
 
 
 In battle_script_commands.c
