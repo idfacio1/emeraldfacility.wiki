@@ -6,6 +6,7 @@ Emerald Facility was made with extensive help from the Pokeemerald romhacking co
 * -[grunt-lucas](https://github.com/grunt-lucas) and porytiles, for lessening the suicidal ideation previously associated with adding new tilesets to porymap
 * -RHH, pret, and Team Aqua's Hideout Discords and communities
 * -[Archie5000](https://github.com/TeamAquasHideout), for his tutorial videos, help with the randomizer code, and everything else
+* -Mudskip and Archie for the Birch Case, 9 starters!
 * -[RavePossum](https://github.com/ravepossum), for his help on basically every single problem I had, including the Safari Ball issue
 * -[PCG](https://github.com/PCG06), for his help and for creating the Dynamic Trainer Leveling with evolutions used in Emerald Facility
 * -Diego Mertens, who created [Dynamic Wild Pokemon Leveling](https://www.pokecommunity.com/threads/simple-modifications-directory.416647/post-10100138) and [PLA-style Move Relearner](https://www.pokecommunity.com/threads/simple-modifications-directory.416647/post-10470602) as used in Emerald Facility
