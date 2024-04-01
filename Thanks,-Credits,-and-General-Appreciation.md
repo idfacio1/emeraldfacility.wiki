@@ -5,10 +5,10 @@ Emerald Facility was made with extensive help from the Pokeemerald romhacking co
 * -[Marcus Huderle](https://github.com/huderlem) and Porymap, the most fun cooding tool in existence. Also Poryscript, the less fun but equally useful tool
 * -[grunt-lucas](https://github.com/grunt-lucas) and porytiles, for lessening the suicidal ideation previously associated with adding new tilesets to porymap
 * -RHH, pret, and Team Aqua's Hideout Discords and communities
-* -[Archie5000](https://github.com/TeamAquasHideout), for his tutorial videos, help with the randomizer code, and endless patience
+* -[Archie5000](https://github.com/TeamAquasHideout), for his tutorial videos, help with the randomizer code, and everything else
 * -[RavePossum](https://github.com/ravepossum), for his help on basically every single problem I had, including the Safari Ball issue
 * -[PCG](https://github.com/PCG06), for his help and for creating the Dynamic Trainer Leveling with evolutions used in Emerald Facility
-* -Diego Mertens, who created [Dynamic Wild Pokemon Leveling](https://www.pokecommunity.com/threads/simple-modifications-directory.416647/post-10100138) used in Emerald Facility
+* -Diego Mertens, who created [Dynamic Wild Pokemon Leveling](https://www.pokecommunity.com/threads/simple-modifications-directory.416647/post-10100138) and [PLA-style Move Relearner](https://www.pokecommunity.com/threads/simple-modifications-directory.416647/post-10470602) as used in Emerald Facility
 * -[Fuckin'...Albuterol](https://www.youtube.com/watch?v=z9axM3OY2T8)
 * -[ShinyDragonHunter](https://github.com/ShinyDragonHunter), for his excellent ideas, coding help, and inspiring work
 * -[Pawkkie](https://github.com/Pawkkie), for his help and extremely clutch knowledge of pokeemerald
